@@ -26,15 +26,15 @@ onMounted(async () => {
 
 <template>
   <div class="min-h-screen flex flex-col bg-gray-50 text-[#1A1A1A] font-['Dosis']">
-<header class="bg-[#0070BB] text-white shadow-md sticky top-0 z-20">
-  <nav class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <header class="bg-[#0070BB] text-white shadow-md sticky top-0 z-20">
+      <nav class="max-w-screen-xl flex flex-wrap justify-between items-center  mx-auto p-4">
     <!-- Logo a název -->
-    <RouterLink to="/" class="flex items-center gap-3">
-      <img :src="academyLogo" alt="Think different Academy Logo" class="h-8 object-contain" />
-      <span class="self-center text-xl sm:text-2xl font-bold whitespace-nowrap">
-        Think different Academy
-      </span>
-    </RouterLink>
+          <RouterLink to="/" class="flex items-center gap-3">
+            <img :src="academyLogo" alt="Think different Academy Logo" class="h-8 object-contain" />
+            <span class="self-center text-xl sm:text-2xl font-bold whitespace-nowrap">
+              Think different Academy
+            </span>
+          </RouterLink>
 
     <!-- Pravá část: Status + hamburger tlačítko na mobilu -->
     <div class="flex items-center gap-3 md:order-2">
@@ -73,16 +73,6 @@ onMounted(async () => {
       id="navbar-default"
     >
       <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 rounded-lg bg-[#005a96] md:bg-transparent md:flex-row md:space-x-8 md:mt-0">
-        <li>
-          <RouterLink
-            to="/"
-            @click="mobileMenuOpen = false"
-            active-class="bg-white/20 md:bg-transparent md:underline md:underline-offset-4 font-bold"
-            class="block py-2 px-3 text-white rounded hover:bg-white/15 md:hover:bg-transparent md:hover:text-white/80 md:p-0"
-          >
-            Domů
-          </RouterLink>
-        </li>
         <li>
           <RouterLink
             to="/stops"
