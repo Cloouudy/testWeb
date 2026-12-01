@@ -1,7 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import StopsView from '../views/stops.vue'
 import StopDetailView from '../views/StopDetailView.vue'
-import LinesView from "../views/LinesView.vue/index.js";
+import LinesView from "../views/LinesView.vue";
 
 
 
