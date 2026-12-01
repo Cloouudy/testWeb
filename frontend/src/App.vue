@@ -1,6 +1,7 @@
 <script setup>
 import { ref, onMounted } from 'vue'
 import academyLogo from './assets/icons/Think-different-Academy_LOGO_bily.svg'
+import RoutesView from './views/RoutesView.vue'
 
 const teamInfo = ref({ team_name: 'Načítám...', members: 'Načítám...' })
 const status = ref('Načítám...')
@@ -33,6 +34,11 @@ onMounted(async () => {
         Status: <span class="font-semibold">{{ status }}</span>
       </div>
     </header>
+
+    <nav>
+      <RouterLink to="/routes">Linky</RouterLink>
+    </nav>
+
 
     <main class="flex-1 flex flex-col">
       <router-view />

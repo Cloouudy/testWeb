@@ -1,6 +1,9 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import StopsView from '../views/stops.vue'
 import StopDetailView from '../views/StopDetailView.vue'
+import RoutesView from "../views/RoutesView.vue";
+
+
 
 const router = createRouter({
   history: createWebHistory(),
@@ -18,6 +21,11 @@ const router = createRouter({
       path: '/stops/:id',
       name: 'stop-detail',
       component: StopDetailView
+    },
+    {
+      path: '/routes',
+      name: 'routes',
+      component: RoutesView,
     }
   ]
 })
